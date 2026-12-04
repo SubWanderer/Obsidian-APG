@@ -1,2 +1,2 @@
 # Obsidian-APG
-This is a test
+This is a [[test]]
