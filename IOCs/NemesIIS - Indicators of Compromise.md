@@ -1,3 +1,6 @@
+# NemesIIS - Indicators of Compromise
+### Context
+NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET on the .NET Framework, for which Microsoft released security updates less than 24 hours earlier as part of its December Patch Tuesday release.
 ### Network Indicators
 
 | Indicator                                | Description                                       |
@@ -70,3 +73,5 @@
 BPC -> Vulnerability -> CVE-2026-142748
 BPC -> Malware -> tdgate
 BPC: malware-type: Remote Access Trojan
+
+
