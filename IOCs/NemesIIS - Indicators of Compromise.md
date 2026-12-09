@@ -69,16 +69,9 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 | td-gate.local / td-tun.local                                     | Internal hostname identifiers associated with gateway and tunneling functionality.       |
 ### NukeRat Indicators
 
-| Indicator                                                        | Context                  |
-| ---------------------------------------------------------------- | ------------------------ |
-| 154.217.234[.]2                                                  | C2                       |
-| 5ca0e85ccae777ee3e0ffcf3588bc7fe03229753f4e9e49331426ef7a28c1257 | Sha of Nim based Implant |
-
-
-### Internal Tracking
-
-| Tags                                    | Galaxies                                |
-| --------------------------------------- | --------------------------------------- |
-| BPC: malware-type: Remote Access Trojan | BPC -> Vulnerability -> CVE-2026-142748 |
-|                                         | BPC -> Malware -> tdgate                |
-
+| Indicator                                                        | Context                                      |
+| ---------------------------------------------------------------- | -------------------------------------------- |
+| 154.217.234[.]2                                                  | C2                                           |
+| 5ca0e85ccae777ee3e0ffcf3588bc7fe03229753f4e9e49331426ef7a28c1257 | Sha of Nim based Implant                     |
+| 220.246.52[.]148                                                 | IP tied to NukeRat Deployment + exploitation |
+| 61.4.97[.]157                                                    | IP tied to NukeRat Deployment + exploitation |
