@@ -75,3 +75,10 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 | 5ca0e85ccae777ee3e0ffcf3588bc7fe03229753f4e9e49331426ef7a28c1257 | Sha of Nim based Implant                     |
 | 220.246.52[.]148                                                 | IP tied to NukeRat Deployment + exploitation |
 | 61.4.97[.]157                                                    | IP tied to NukeRat Deployment + exploitation |
+### xmrig Indicators
+
+| Indicator        | Context                                    |
+| ---------------- | ------------------------------------------ |
+| 104.243.43[.]115 | IP tied to xmrig Deployment + exploitation |
+| supportxmr[.]com | URL tied to xmrig                          |
+
