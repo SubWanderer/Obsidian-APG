@@ -34,8 +34,7 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 | 211[.]167[.]49[.]15                      | IP associated with NemesIIS exploitation attempts |
 | 211[.]167[.]49[.]80                      | IP associated with NemesIIS exploitation attempts |
 | 216[.]36[.]117[.]81                      | IP associated with NemesIIS exploitation attempts |
-| 888317[.]xyz                             | TDGate C2 infrastructure                          |
-| Td-pool-01[.]f1push-eino[.]workers[.]dev | TDGate bootstrap infrastructure                   |
+
 
 | Miner URLs                  | Ports | Description                        |
 | --------------------------- | ----- | ---------------------------------- |
@@ -67,6 +66,8 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 | @@TDHOST@@ / @@TDBOOT@@                                          | Embedded configuration markers associated with C2 and bootstrap infrastructure.          |
 | td-enc-v1                                                        | Distinctive protocol identifier associated with TDGate's application-layer encryption.   |
 | td-gate.local / td-tun.local                                     | Internal hostname identifiers associated with gateway and tunneling functionality.       |
+| 888317[.]xyz                                                     | TDGate C2 infrastructure                                                                 |
+| Td-pool-01[.]f1push-eino[.]workers[.]dev                         | TDGate bootstrap infrastructure                                                          |
 ### NukeRat Indicators
 
 | Indicator                                                        | Context                                      |
