@@ -58,16 +58,22 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 | HttpContext.Current.Response            | Reference to the active HTTP response within injected VB.NET code.                                    |
 | WScript.Shell / StdOut.ReadAll          | Indicators of attempted operating system command execution and output retrieval within HTTP requests. |
 ### TDGate Indicators
-|   |   |
-|---|---|
-|Indicator|Context|
-|nw.exe|Observed filename associated with the Windows variant of TDGate.|
-|f004643fe2538eae4051661e0a567498d46c81c934bf0e0a8ea2ed454e39cc41|SHA-256 hash of the analyzed TDGate executable.|
-|.dsync_rs.cache|Embedded cache filename associated with agent identification and local state management.|
-|__TD_DRIVES__|Distinctive internal marker associated with Windows logical drive enumeration.|
-|@@TDHOST@@ / @@TDBOOT@@|Embedded configuration markers associated with C2 and bootstrap infrastructure.|
-|td-enc-v1|Distinctive protocol identifier associated with TDGate's application-layer encryption.|
-|td-gate.local / td-tun.local|Internal hostname identifiers associated with gateway and tunneling functionality.
+| Indicator                                                        | Context                                                                                  |
+| ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| nw.exe                                                           | Observed filename associated with the Windows variant of TDGate.                         |
+| f004643fe2538eae4051661e0a567498d46c81c934bf0e0a8ea2ed454e39cc41 | SHA-256 hash of the analyzed TDGate executable.                                          |
+| .dsync_rs.cache                                                  | Embedded cache filename associated with agent identification and local state management. |
+| __TD_DRIVES__                                                    | Distinctive internal marker associated with Windows logical drive enumeration.           |
+| @@TDHOST@@ / @@TDBOOT@@                                          | Embedded configuration markers associated with C2 and bootstrap infrastructure.          |
+| td-enc-v1                                                        | Distinctive protocol identifier associated with TDGate's application-layer encryption.   |
+| td-gate.local / td-tun.local                                     | Internal hostname identifiers associated with gateway and tunneling functionality.       |
+### NukeRat Indicators
+
+| Indicator                                                        | Context                  |
+| ---------------------------------------------------------------- | ------------------------ |
+| 154.217.234[.]2                                                  | C2                       |
+| 5ca0e85ccae777ee3e0ffcf3588bc7fe03229753f4e9e49331426ef7a28c1257 | Sha of Nim based Implant |
+
 
 ### Internal Tracking
 
