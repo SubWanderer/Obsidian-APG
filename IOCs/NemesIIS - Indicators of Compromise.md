@@ -70,8 +70,9 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 |td-gate.local / td-tun.local|Internal hostname identifiers associated with gateway and tunneling functionality.
 
 ### Internal Tracking
-BPC -> Vulnerability -> CVE-2026-142748
-BPC -> Malware -> tdgate
-BPC: malware-type: Remote Access Trojan
 
+| Tags                                    | Galaxies                                |
+| --------------------------------------- | --------------------------------------- |
+| BPC: malware-type: Remote Access Trojan | BPC -> Vulnerability -> CVE-2026-142748 |
+|                                         | BPC -> Malware -> tdgate                |
 
