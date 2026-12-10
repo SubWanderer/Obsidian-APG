@@ -68,6 +68,30 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 | td-gate.local / td-tun.local                                     | Internal hostname identifiers associated with gateway and tunneling functionality.       |
 | 888317[.]xyz                                                     | TDGate C2 infrastructure                                                                 |
 | Td-pool-01[.]f1push-eino[.]workers[.]dev                         | TDGate bootstrap infrastructure                                                          |
+
+### FleetAgent V8 and Associated Deployment Indicators
+
+| Indicator                                                        | Context                                                                                |
+| ---------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| avkiller_2d.zip                                                  | Archive associated with suspected defense evasion tooling.                             |
+| f7ad94dd80c54168eb486024dd143143543c0e930e4d6789d37b49c3d4088579 | SHA-256 hash of the recovered deployment archive.                                      |
+| 64e12790ce9c2034a88f5ab07bbce5ff7f44a0709e06b908a52df239b0ab8cdb | SHA-256 hash of the suspected DLL sideloading component (WINMM.dll).                   |
+| config_oegzvp.tmp                                                | High entropy file referenced by the suspected DLL loader.                              |
+| a976f0d51770b827dc18a34203d5553d09c95834183e8a614b648ce5f8963e01 | SHA-256 hash of the suspected protected payload.                                       |
+| v8agent.exe / winsvc.exe                                         | Original and intended deployment filenames associated with FleetAgent V8.              |
+| 958313a5d79f9746dfc993f86b27f14a5b1afde8828c4ce6b1a250317eb2a93e | SHA-256 hash of the analyzed FleetAgent V8 executable.                                 |
+| fleetagentv8                                                     | Embedded Go module name.                                                               |
+| %APPDATA%\Microsoft\EdgeUpdate\winsvc.exe                        | Intended initial deployment path.                                                      |
+| Microsoft\EdgeUpdate\ewzio2zs\ths75esvc.exe                      | Intended persistent installation path relative to APPDATA or LOCALAPPDATA.             |
+| WinUpdateE7RH                                                    | Registry Run value associated with persistence.                                        |
+| WinUpdateZUJS3                                                   | Embedded scheduled task identifier.                                                    |
+| WinComponentJVHZF                                                | Additional embedded scheduled task identifier.                                         |
+| Global\pdbehhhxzp                                                | Mutex associated with single instance functionality.                                   |
+| ARTEX-AVK-                                                       | Distinctive deployment verification marker prefix.                                     |
+| zoom.exe / WINMM.dll                                             | Suspected DLL sideloading combination when launched from an unusual staging directory. |
+| 179[.]43[.]175[.]22                                              | FleetAgent V8 payload distribution and configured C2 infrastructure.                   |
+| 179.43.175.22[.]nip[.]io                                         | FleetAgent V8 payload distribution and configured C2 hostname.                         |
+| wss://179.43.175.22[.]nip[.]io/agent                             | Embedded FleetAgent V8 WebSocket C2 endpoint.                                          |
 ### NukeRat Indicators
 
 | Indicator                                                        | Context                                      |
