@@ -106,5 +106,3 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 | ---------------- | ------------------------------------------ |
 | 104.243.43[.]115 | IP tied to xmrig Deployment + exploitation |
 | supportxmr[.]com | URL tied to xmrig                          |
-
-Quick Test for Cross Platform
