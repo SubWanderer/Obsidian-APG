@@ -3,37 +3,37 @@
 NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET on the .NET Framework, for which Microsoft released security updates less than 24 hours earlier as part of its December Patch Tuesday release.
 ### Network Indicators
 
-| Indicator                                | Description                                       |
-| ---------------------------------------- | ------------------------------------------------- |
-| 23[.]95[.]230[.]28                       | IP associated with NemesIIS exploitation attempts |
-| 23[.]154[.]136[.]177                     | IP associated with NemesIIS exploitation attempts |
-| 23[.]157[.]88[.]31                       | IP associated with NemesIIS exploitation attempts |
-| 38[.]91[.]106[.]5                        | IP associated with NemesIIS exploitation attempts |
-| 38[.]99[.]82[.]151                       | IP associated with NemesIIS exploitation attempts |
-| 38[.]107[.]226[.]234                     | IP associated with NemesIIS exploitation attempts |
-| 38[.]114[.]123[.]5                       | IP associated with NemesIIS exploitation attempts |
-| 38[.]143[.]66[.]60                       | IP associated with NemesIIS exploitation attempts |
-| 64[.]227[.]158[.]5                       | IP associated with NemesIIS exploitation attempts |
-| 67[.]220[.]72[.]79                       | IP associated with NemesIIS exploitation attempts |
-| 67[.]220[.]73[.]34                       | IP associated with NemesIIS exploitation attempts |
-| 67[.]220[.]85[.]202                      | IP associated with NemesIIS exploitation attempts |
-| 134[.]209[.]196[.]5                      | IP associated with NemesIIS exploitation attempts |
-| 134[.]209[.]214[.]41                     | IP associated with NemesIIS exploitation attempts |
-| 137[.]184[.]195[.]44                     | IP associated with NemesIIS exploitation attempts |
-| 138[.]197[.]154[.]169                    | IP associated with NemesIIS exploitation attempts |
-| 159[.]65[.]90[.]60                       | IP associated with NemesIIS exploitation attempts |
-| 162[.]243[.]114[.]228                    | IP associated with NemesIIS exploitation attempts |
-| 169[.]197[.]142[.]15                     | IP associated with NemesIIS exploitation attempts |
-| 178[.]62[.]196[.]82                      | IP associated with NemesIIS exploitation attempts |
-| 178[.]128[.]46[.]165                     | IP associated with NemesIIS exploitation attempts |
-| 180[.]102[.]245[.]171                    | IP associated with NemesIIS exploitation attempts |
-| 203[.]55[.]81[.]2                        | IP associated with NemesIIS exploitation attempts |
-| 211[.]167[.]32[.]172                     | IP associated with NemesIIS exploitation attempts |
-| 211[.]167[.]38[.]218                     | IP associated with NemesIIS exploitation attempts |
-| 211[.]167[.]38[.]226                     | IP associated with NemesIIS exploitation attempts |
-| 211[.]167[.]49[.]15                      | IP associated with NemesIIS exploitation attempts |
-| 211[.]167[.]49[.]80                      | IP associated with NemesIIS exploitation attempts |
-| 216[.]36[.]117[.]81                      | IP associated with NemesIIS exploitation attempts |
+| Indicator             | Description                                       |     |
+| --------------------- | ------------------------------------------------- | --- |
+| 23[.]95[.]230[.]28    | IP associated with NemesIIS exploitation attempts |     |
+| 23[.]154[.]136[.]177  | IP associated with NemesIIS exploitation attempts |     |
+| 23[.]157[.]88[.]31    | IP associated with NemesIIS exploitation attempts |     |
+| 38[.]91[.]106[.]5     | IP associated with NemesIIS exploitation attempts |     |
+| 38[.]99[.]82[.]151    | IP associated with NemesIIS exploitation attempts |     |
+| 38[.]107[.]226[.]234  | IP associated with NemesIIS exploitation attempts |     |
+| 38[.]114[.]123[.]5    | IP associated with NemesIIS exploitation attempts |     |
+| 38[.]143[.]66[.]60    | IP associated with NemesIIS exploitation attempts |     |
+| 64[.]227[.]158[.]5    | IP associated with NemesIIS exploitation attempts |     |
+| 67[.]220[.]72[.]79    | IP associated with NemesIIS exploitation attempts |     |
+| 67[.]220[.]73[.]34    | IP associated with NemesIIS exploitation attempts |     |
+| 67[.]220[.]85[.]202   | IP associated with NemesIIS exploitation attempts |     |
+| 134[.]209[.]196[.]5   | IP associated with NemesIIS exploitation attempts |     |
+| 134[.]209[.]214[.]41  | IP associated with NemesIIS exploitation attempts |     |
+| 137[.]184[.]195[.]44  | IP associated with NemesIIS exploitation attempts |     |
+| 138[.]197[.]154[.]169 | IP associated with NemesIIS exploitation attempts |     |
+| 159[.]65[.]90[.]60    | IP associated with NemesIIS exploitation attempts |     |
+| 162[.]243[.]114[.]228 | IP associated with NemesIIS exploitation attempts |     |
+| 169[.]197[.]142[.]15  | IP associated with NemesIIS exploitation attempts |     |
+| 178[.]62[.]196[.]82   | IP associated with NemesIIS exploitation attempts |     |
+| 178[.]128[.]46[.]165  | IP associated with NemesIIS exploitation attempts |     |
+| 180[.]102[.]245[.]171 | IP associated with NemesIIS exploitation attempts |     |
+| 203[.]55[.]81[.]2     | IP associated with NemesIIS exploitation attempts |     |
+| 211[.]167[.]32[.]172  | IP associated with NemesIIS exploitation attempts |     |
+| 211[.]167[.]38[.]218  | IP associated with NemesIIS exploitation attempts |     |
+| 211[.]167[.]38[.]226  | IP associated with NemesIIS exploitation attempts |     |
+| 211[.]167[.]49[.]15   | IP associated with NemesIIS exploitation attempts |     |
+| 211[.]167[.]49[.]80   | IP associated with NemesIIS exploitation attempts |     |
+| 216[.]36[.]117[.]81   | IP associated with NemesIIS exploitation attempts |     |
 
 
 | Miner URLs                  | Ports | Description                        |
@@ -107,3 +107,4 @@ NemesIIS (CVE-2026-142748), a critical unauthenticated remote code execution (RC
 | 104.243.43[.]115 | IP tied to xmrig Deployment + exploitation |
 | supportxmr[.]com | URL tied to xmrig                          |
 
+Quick Test for Cross Platform
