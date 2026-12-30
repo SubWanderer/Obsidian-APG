@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"afc21b011007312c","x":-199,"y":-227,"width":250,"height":60,"type":"text","text":"Test"},
+		{"id":"e81a8362193c990d","x":-300,"y":-20,"width":250,"height":60,"type":"text","text":"test\n"}
+	],
+	"edges":[
+		{"id":"ad067eeec2ab3979","fromNode":"afc21b011007312c","fromSide":"bottom","toNode":"e81a8362193c990d","toSide":"top"},
+		{"id":"c22e99791fcf35c6","fromNode":"e81a8362193c990d","fromSide":"right","toNode":"afc21b011007312c","toSide":"right"}
+	]
+}
